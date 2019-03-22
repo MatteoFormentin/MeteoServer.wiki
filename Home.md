@@ -1,1 +1,1 @@
-Welcome to the MeteoServer wiki!
+Welcome to the Meteo Server wiki!
